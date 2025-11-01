@@ -5,7 +5,7 @@ import { Dialog } from 'primereact/dialog';
 import { InputNumber } from 'primereact/inputnumber';
 import { Button } from 'primereact/button';
 
-const PAGE_SIZE = 10;
+
 const MAX_TOTAL_COUNT = Number.MAX_SAFE_INTEGER;
 
 const LOCAL_STORAGE_SELECTION_PREFIX = 'artwork-selection-page-';
